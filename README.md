@@ -7,9 +7,9 @@
 | Floor | Project | Built with | Try it |
 |:--|:--|:--|:--|
 | Roof | [El Borot HaMayim](https://github.com/ofriimor/el-borot-hamayim) | Next.js, Supabase, Gemini | [Open the app](https://el-borot-hamayim.vercel.app) |
-| 4 | [Piano Tutor](https://github.com/ofriimor/piano-tutorial-video) | Python, OpenVINO, FFmpeg | |
-| 3 | [Kids of the Future](https://github.com/ofriimor/kids-of-the-future) | Python, FastAPI, FFmpeg | |
-| 2 | [Access Request Assistant](https://github.com/ofriimor/access-request-assistant) | Python, Pydantic, Gemini | |
-| 1 | [3D Tiles Security Scanner](https://github.com/ofriimor/3dtiles-security-scanner) | Python, FastAPI, Docker | |
+| 4 | [Piano Tutor](https://github.com/ofriimor/piano-tutorial-video) | Python, OpenVINO, FFmpeg | [Install and run](https://github.com/ofriimor/piano-tutorial-video#install) |
+| 3 | [Kids of the Future](https://github.com/ofriimor/kids-of-the-future) | Python, FastAPI, FFmpeg | [Watch the channel](https://kids-of-the-future-gold.vercel.app) |
+| 2 | [Access Request Assistant](https://github.com/ofriimor/access-request-assistant) | Python, Pydantic, Gemini | [See real runs](https://github.com/ofriimor/access-request-assistant/tree/HEAD/evidence) |
+| 1 | [3D Tiles Security Scanner](https://github.com/ofriimor/3dtiles-security-scanner) | Python, FastAPI, Docker | [Run with Docker](https://github.com/ofriimor/3dtiles-security-scanner#docker) |
 | -2 | [Haniti](https://github.com/ofriimor/haniti) | Next.js, FastAPI, PostgreSQL | [Open the app](https://haniti.vercel.app) |
 | Roots | [Generous Tree](https://github.com/ofriimor/Generous-Tree) | Next.js, Supabase | [Open the app](https://generous-tree.vercel.app) |
