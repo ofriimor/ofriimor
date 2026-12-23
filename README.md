@@ -1,55 +1,15 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <img src="assets/banner-light.svg" alt="Ofri Mor, built from toy bricks, next to a backpack, a padlock, a piano, a TV and a map pin" width="100%" />
-</picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg" /><img align="top" width="100%" src="assets/sky-light.svg" alt="Ofri Mor. I build AI products where the model understands and tested code decides." /></picture><a href="https://github.com/ofriimor/el-borot-hamayim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/roof-dark.svg" /><img align="top" width="100%" src="assets/roof-light.svg" alt="On the roof, with a hiking backpack: El Borot HaMayim, Israel's hiking passport" /></picture></a><a href="https://github.com/ofriimor/piano-tutorial-video"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/piano-dark.svg" /><img align="top" width="100%" src="assets/piano-light.svg" alt="The music room: Piano Tutor, a recording in, a falling-notes lesson out" /></picture></a><a href="https://github.com/ofriimor/kids-of-the-future"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kids-dark.svg" /><img align="top" width="100%" src="assets/kids-light.svg" alt="The TV room: Kids of the Future, a TV channel that never pauses" /></picture></a><a href="https://github.com/ofriimor/access-request-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/access-dark.svg" /><img align="top" width="100%" src="assets/access-light.svg" alt="The locked door: Access Request Assistant, the model understands, the code decides, a human approves" /></picture></a><a href="https://github.com/ofriimor/3dtiles-security-scanner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles-dark.svg" /><img align="top" width="100%" src="assets/tiles-light.svg" alt="The lab: 3D Tiles Security Scanner finds the bad block before the viewer does" /></picture></a><a href="https://github.com/ofriimor/haniti"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/garage-dark.svg" /><img align="top" width="100%" src="assets/garage-light.svg" alt="The underground garage: Haniti remembers where you parked" /></picture></a><a href="https://github.com/ofriimor/Generous-Tree"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/roots-dark.svg" /><img align="top" width="100%" src="assets/roots-light.svg" alt="Under the tree: Generous Tree, a personal finance app that plans and never moves money" /></picture></a>
+</p>
 
-### I build AI products where the model understands and tested code decides.
+**Every floor is a project. Click one to go in.** Switch GitHub to dark mode and night falls.
 
-## Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ofriimor/el-borot-hamayim"><img src="assets/el-borot-hamayim.png" alt="Three screens of the El Borot HaMayim app" width="100%" /></a>
-<h3><a href="https://github.com/ofriimor/el-borot-hamayim">El Borot HaMayim</a></h3>
-<p>Israel's hiking passport: 403 day routes, a stamp for each one you walk, and Naomi, a Hebrew assistant who only suggests routes from the app's own data.</p>
-<p><sub>Next.js · Supabase · Gemini</sub><br /><a href="https://el-borot-hamayim.vercel.app"><b>Open the app</b></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ofriimor/access-request-assistant"><img src="assets/access-request-assistant.png" alt="Access Request Assistant logo" width="100%" /></a>
-<h3><a href="https://github.com/ofriimor/access-request-assistant">Access Request Assistant</a></h3>
-<p>From one sentence to a verified access grant. Gemini reads the request, plain rules decide, and a manager approves. 36 scenarios, including prompt injection.</p>
-<p><sub>Python · Pydantic · Gemini</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ofriimor/piano-tutorial-video"><img src="assets/piano-tutor.png" alt="Falling notes above a piano keyboard" width="100%" /></a>
-<h3><a href="https://github.com/ofriimor/piano-tutorial-video">Piano Tutor</a></h3>
-<p>Turns a piano recording into a falling-notes tutorial video that shows every key, both hands and the pedal, plus a MIDI file.</p>
-<p><sub>Python · OpenVINO · FFmpeg</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ofriimor/kids-of-the-future"><img src="assets/kids-of-the-future.png" alt="Kids of the Future logo, in Hebrew" width="100%" /></a>
-<h3><a href="https://github.com/ofriimor/kids-of-the-future">Kids of the Future</a></h3>
-<p>A nostalgic TV channel that never pauses. The server keeps the clock, so every viewer joins the same moment of the same episode.</p>
-<p><sub>Python · FastAPI · FFmpeg</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ofriimor/3dtiles-security-scanner"><img src="assets/3dtiles-security-scanner.png" alt="A city of 3D tiles with one unsafe tile in red" width="100%" /></a>
-<h3><a href="https://github.com/ofriimor/3dtiles-security-scanner">3D Tiles Security Scanner</a></h3>
-<p>Checks, cleans and re-checks untrusted 3D map packages for Zip Slip, SSRF, XSS and malformed models. Tested on 80 hand-built packages.</p>
-<p><sub>Python · FastAPI · Docker</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ofriimor/haniti"><img src="assets/haniti.png" alt="Haniti's map pin logo" width="100%" /></a>
-<h3><a href="https://github.com/ofriimor/haniti">Haniti</a></h3>
-<p>Remembers where you parked. A photo of the garage sign becomes a floor, zone and spot, and it says so when it doesn't know.</p>
-<p><sub>Next.js · FastAPI · PostgreSQL</sub><br /><a href="https://haniti.vercel.app"><b>Open the app</b></a></p>
-</td>
-</tr>
-</table>
-
-Also: [Generous Tree](https://github.com/ofriimor/Generous-Tree), a personal finance app in Hebrew that plans and never moves money. [Open the app](https://generous-tree.vercel.app)
+| Floor | Project | Built with | Try it |
+|:--|:--|:--|:--|
+| Roof | [El Borot HaMayim](https://github.com/ofriimor/el-borot-hamayim) | Next.js, Supabase, Gemini | [Open the app](https://el-borot-hamayim.vercel.app) |
+| 4 | [Piano Tutor](https://github.com/ofriimor/piano-tutorial-video) | Python, OpenVINO, FFmpeg | |
+| 3 | [Kids of the Future](https://github.com/ofriimor/kids-of-the-future) | Python, FastAPI, FFmpeg | |
+| 2 | [Access Request Assistant](https://github.com/ofriimor/access-request-assistant) | Python, Pydantic, Gemini | |
+| 1 | [3D Tiles Security Scanner](https://github.com/ofriimor/3dtiles-security-scanner) | Python, FastAPI, Docker | |
+| -2 | [Haniti](https://github.com/ofriimor/haniti) | Next.js, FastAPI, PostgreSQL | [Open the app](https://haniti.vercel.app) |
+| Roots | [Generous Tree](https://github.com/ofriimor/Generous-Tree) | Next.js, Supabase | [Open the app](https://generous-tree.vercel.app) |
