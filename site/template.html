@@ -29,14 +29,14 @@ button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
 h1 svg{display:block;width:100%;max-width:400px;height:auto}
 .lead{font-size:20px;line-height:1.4;font-weight:600;margin:22px 0 14px;max-width:26em;min-height:4.2em}
 .top a{display:inline-block;padding:10px 0;margin-right:22px;font-weight:600;text-underline-offset:4px}
-.panel{position:sticky;top:min(16px,100vh - 722px);margin-top:20px;background:#1e2934;color:#f4f1e8;border:10px solid #7b828b;background-image:none;padding:18px 18px 16px}
+.panel{position:sticky;top:min(16px,100vh - 736px);margin-top:20px;background:#1e2934;color:#f4f1e8;border:10px solid #7b828b;background-image:none;padding:18px 18px 16px}
 .panel h2{font-size:23px;line-height:1.15}
-.hint{font-size:15px;color:#c3ccd6;margin:0 0 4px;min-height:3em}
-.roles{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 10px}
+.hint{font-size:15px;color:#c3ccd6;margin:4px 0 10px;min-height:3em}
+.roles{display:flex;flex-wrap:wrap;gap:6px}.foot{border-top:1px solid #3b4956;padding-top:10px}.foot span{display:block;font-size:14px;font-weight:600;margin-bottom:7px}
 .roles button{background:none;border:2px solid #66727f;padding:6px 10px;min-height:38px;font-size:15px;font-weight:600}
 .roles button[aria-pressed=true]{background:#ffc93c;border-color:#ffc93c;color:#17171c}
-.fam{display:grid;grid-template-columns:78px 1fr;gap:8px;margin-top:4px}
-.fam h3{font-size:13px;font-weight:400;color:#c3ccd6;padding-top:15px}
+.fam{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:5px 0 9px;border-top:1px solid #3b4956}
+.fam h3{font-size:14px;line-height:1.25;font-weight:600;color:#f4f1e8;padding-top:11px}
 .bs{display:flex;flex-wrap:wrap;gap:0 4px}
 .b{--c:#e4474f;position:relative;border:0;background:var(--c);color:#17171c;margin-top:9px;padding:3px 9px 4px;font-size:14px;font-weight:600;box-shadow:inset 0 -3px rgb(0 0 0/.2);line-height:1.35}
 .b::after{content:"";position:absolute;inset:-7px -2px -2px}
@@ -45,8 +45,9 @@ h1 svg{display:block;width:100%;max-width:400px;height:auto}
 .ai{--c:#ff8a80}.code{--c:#ffc93c}.back{--c:#9be03a}.data{--c:#7db6ff}.see{--c:#ffa15c}.run{--c:#6fd6c6}
 .picked .b:not(.hit){--c:#46525f;color:#cfd6dd}
 .b.hit{box-shadow:inset 0 -3px rgb(0 0 0/.2),0 0 0 2px #fff}
-.reset{background:none;border:0;padding:8px 0 0;font-size:15px;text-decoration:underline;text-underline-offset:3px;min-height:36px}
-.reset[hidden]{display:block;visibility:hidden}
+.bar{display:none}
+.reset{position:absolute;right:18px;top:14px;background:none;border:0;padding:0;font-size:15px;text-decoration:underline;text-underline-offset:3px;min-height:36px}
+.reset[hidden]{display:none}
 .house{padding-top:20px}
 .floor{position:relative;scroll-margin-top:16px}
 .pic{display:block;position:relative}.pic img{display:block;width:100%;height:auto}
@@ -82,13 +83,11 @@ h1 svg{display:block;width:100%;max-width:400px;height:auto}
 @media(max-width:940px){
 .grid{display:block;padding:0}.left{padding:0}
 .hero{padding:28px 20px 0}.lead{min-height:0;font-size:19px;margin:18px 0 8px}
-.left{display:contents}.panel{z-index:3;top:calc(-1*var(--off,96px));margin:14px 0 0;border-width:0 0 6px;padding:12px 0 6px}
-.panel h2,.hint,.roles,.reset{margin-left:20px;margin-right:20px}.hint{min-height:2.7em;margin-bottom:0;font-size:14px;line-height:1.35;padding-top:6px;padding-right:84px}
-.panel h2{font-size:20px}
-.roles{flex-wrap:nowrap;overflow-x:auto;margin-top:8px;margin-bottom:6px}.roles button{flex:none}
-.fams{display:flex;overflow-x:auto;gap:18px;padding:0 20px 8px;scrollbar-width:none}
-.fam{display:block;flex:none;margin:0}.fam h3{padding:4px 0 0}.bs{flex-wrap:nowrap;gap:6px}.b{flex:none;padding:9px 12px 10px;font-size:15px;margin-top:7px}
-.reset{position:absolute;right:20px;top:var(--off,96px);margin:0!important;padding:4px 0;min-height:44px;font-size:14px}.floor{scroll-margin-top:150px}
+.panel{position:static;margin:16px 10px 0;border-width:8px;padding:16px 14px}
+.hint{min-height:0}.fam{display:block;padding:9px 0 12px}.fam h3{padding:0}.bs{gap:3px 6px}.b{padding:8px 11px 9px;font-size:15px;margin-top:10px}
+.roles button{min-height:44px}.panel .reset{display:none}.floor{scroll-margin-top:14px}
+.bar{position:sticky;bottom:0;z-index:4;background:#ffc93c;color:#17171c;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));gap:8px;align-items:center}.bar:not([hidden]){display:flex}
+.bar p{flex:1;font-size:15px;line-height:1.25;font-weight:600}.bar button{flex:none;min-height:44px;padding:0 13px;font-size:15px;font-weight:600;border:2px solid #17171c;background:none}.bar #next{background:#17171c;color:#fff}
 .house{padding:16px 10px 0;max-width:720px;margin:auto}
 }
 @media(max-width:620px){.slab{grid-template-columns:1fr;padding:12px 14px 16px}.slab p{min-height:0}.ls{justify-content:flex-start;margin-top:6px}.ls a,.ls button{min-height:44px;padding:0 11px}
@@ -101,20 +100,22 @@ h1 svg{display:block;width:100%;max-width:400px;height:auto}
 <div class="world"><div class="grid">
 <div class="left">
 <header class="hero"><h1 aria-label="Ofri Mor">{{NAME}}</h1>
-<p class="lead" id="lead">I build AI products where the model understands and tested code decides. This is the house they live in.</p>
+<p class="lead" id="lead">Data analyst and data engineer. I bring AI into the tools people already use, like Tableau and Grafana.</p>
 <nav class="top" aria-label="Links"><a href="https://github.com/ofriimor">GitHub</a><a href="https://www.linkedin.com/in/ofri-mor-10a7b7422">LinkedIn</a><a href="#work">Experience</a></nav></header>
 <section class="panel" id="panel" aria-label="Skills">
-<h2>Pick a skill</h2>
-<div class="roles" role="group" aria-label="Or see the house for a role">{{ROLES}}</div>
-<p class="hint" id="hint" aria-live="polite">The lights stay on where I used it. Each stud on a brick is one room.</p>
+<h2>My skills</h2>
+<p class="hint" id="hint" aria-live="polite">Pick one, and the lights stay on in the rooms where I used it.</p>
 <div class="fams">{{FAMS}}</div>
-<button type="button" class="reset" id="reset" hidden>All lights on</button>
+<div class="foot"><span id="by">Or by role</span><div class="roles" role="group" aria-labelledby="by">{{ROLES}}</div></div>
+<button type="button" class="reset" id="reset" hidden>Turn all the lights on</button>
 </section>
 </div>
 <div class="house">{{ROOMS}}</div>
-</div></div>
+</div>
+<div class="bar" id="bar" hidden><p id="barText"></p><button type="button" id="next">Next room</button><button type="button" id="back">Skills</button></div>
+</div>
 <section class="band" id="work"><div class="in"><h2>What I build at the day job</h2>
-<p class="sub">Data and software engineer, Israel Defense Forces, 2024 to today. I work directly with the people who use the tools, and own them from the first conversation to production.</p>
+<p class="sub">Data analyst and data engineer, Israel Defense Forces, 2024 to today. Part of the job is forward deployed: I sit with the teams, learn what they need, and stretch Tableau and Grafana until they do it.</p>
 <ul>{{WORK}}</ul></div></section>
 <section class="band" id="court"><div class="in"><h2>Away from the keyboard, and at another one</h2>
 <div class="net">
@@ -136,7 +137,7 @@ const names=Object.keys(D.skills);
 function show(key,push=true){
  let lit=null,say={},hits=[],h=base.hint,l=base.lead;
  const skill=names.find(n=>slug(n)===key),role=D.roles[key],room=key.startsWith('in-')&&D.rooms[key.slice(3)];
- if(skill){say=D.skills[skill];lit=Object.keys(say);hits=[skill];h=`${skill} lights ${lit.length} of 7 rooms. Each one says what it did there.`}
+ if(skill){say=D.skills[skill];lit=Object.keys(say);hits=[skill];h=`${skill} was used in ${lit.length} of 7 rooms. Each one says what it did there.`}
  else if(role){lit=role[1];hits=role[2];say=role[3];h=`The house for a ${role[0]} role. This view has its own link.`;l=leads[key]}
  else if(room){const r=key.slice(3);lit=[r];hits=names.filter(n=>D.skills[n][r]);h=`${room[0]} uses ${hits.length} of these skills.`}
  else key='';
@@ -145,25 +146,30 @@ function show(key,push=true){
  panel.classList.toggle('picked',!!lit);
  $$('.b').forEach(b=>{const on=hits.includes(b.dataset.skill);b.classList.toggle('hit',on);b.setAttribute('aria-pressed',on)});
  $$('.roles button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.role===key));
- hint.textContent=h;lead.textContent=l;$('#reset').hidden=!lit;
+ hint.textContent=h;lead.textContent=l;$('#reset').hidden=!lit;$('#bar').hidden=!lit;$('#next').hidden=!lit||lit.length<2;
+ if(lit)$('#barText').textContent=(skill||(role?role[0]:room[0]))+': '+(room?hits.length+' skills':lit.length+(lit.length===1?' room':' rooms'));
  if(push)history.replaceState(null,'',key?'#'+key:location.pathname+location.search);
  return lit;
 }
 const narrow=matchMedia('(max-width:940px)');
+let at=-1;
+const lights=()=>$$('.floor:not(.dark)');
+const see=f=>f.scrollIntoView({block:narrow.matches?'start':'center'});
+function next(){const l=lights();at=(at+1)%l.length;see(l[at])}
 function pick(key){
- const lit=show(key===now?'':key);
- if(!lit)return;
- // bring the first lit room into view if none is on screen
- const seen=lit.some(r=>{const b=$('#r-'+r+' .slab').getBoundingClientRect();return b.top>(narrow.matches?panel.getBoundingClientRect().bottom:0)&&b.bottom<innerHeight});
- if(!seen)$('#r-'+Object.keys(D.rooms).find(r=>lit.includes(r))).scrollIntoView({block:narrow.matches?'start':'center'});
+ at=-1;
+ if(!show(key===now?'':key))return;
+ if(narrow.matches)return next();
+ const seen=lights().some(f=>{const b=f.lastChild.getBoundingClientRect();return b.top>0&&b.bottom<innerHeight});
+ if(!seen)see(lights()[0]);
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.skill)pick(slug(b.dataset.skill));else if(b.dataset.role)pick(b.dataset.role);
- else if(b.dataset.room){show(now==='in-'+b.dataset.room?'':'in-'+b.dataset.room);const h=$('.b.hit');if(h&&narrow.matches)h.parentNode.parentNode.parentNode.scrollTo({left:h.offsetLeft-20})}
+ else if(b.dataset.room){show(now==='in-'+b.dataset.room?'':'in-'+b.dataset.room);if(now&&narrow.matches)panel.scrollIntoView()}
+ else if(b.id==='next')next();else if(b.id==='back'){show('');panel.scrollIntoView()}
  else if(b.id==='reset')show('');
 });
-const size=()=>panel.style.setProperty('--off',hint.offsetTop+'px');addEventListener('resize',size);size();
 const go=()=>{const k=location.hash.slice(1);if(k&&!document.getElementById(k))show(k,false)};
 addEventListener('hashchange',go);go();
 }</script>
