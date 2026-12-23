@@ -28,7 +28,7 @@ img,svg{display:block;max-width:100%;height:auto}a{color:inherit}
 .hero .say{align-self:center;padding:56px 0}
 .hero h1 svg{width:100%;max-width:560px}
 .hero .line{font-size:clamp(42px,5vw,64px);margin-top:34px;max-width:12em}
-.hero ul{margin-top:34px}.hero li{--b:#fff}.hero .in{position:relative}.sun,.cloud{position:absolute}.sun{width:118px;right:32px;top:34px}.cloud{width:150px;animation:drift 40s ease-in-out infinite alternate}.c1{left:46%;top:86px}.c2{left:32px;top:44px;width:110px;animation-delay:-18s}@keyframes drift{to{transform:translateX(90px)}}
+.hero .in{position:relative}.sun,.cloud{position:absolute}.sun{width:118px;right:32px;top:34px}.cloud{width:150px;animation:drift 40s ease-in-out infinite alternate}.c1{left:46%;top:86px}.c2{left:32px;top:44px;width:110px;animation-delay:-18s}@keyframes drift{to{transform:translateX(90px)}}
 .hero .me{align-self:end;width:100%;max-width:470px;justify-self:end}
 .floor{height:30px;background:#a93345;border-top:10px solid #d24b5a}
 .btn{display:inline-block;background:#17171c;color:#fff;font-weight:600;font-size:18px;text-decoration:none;padding:15px 24px}
@@ -37,9 +37,9 @@ img,svg{display:block;max-width:100%;height:auto}a{color:inherit}
 .step .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,7vw,96px);align-items:center}
 .step:nth-of-type(odd) img{order:2}.step:nth-of-type(odd) .in{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
 .step h2{font-size:clamp(50px,6.4vw,84px)}.step p{margin-top:18px;font-size:21px;max-width:24em}
-.step ul,.bricks{list-style:none;display:flex;flex-wrap:wrap;gap:20px 10px;margin-top:38px}
-.step li,.bricks li{--b:#ffc93c;transition:transform .15s;position:relative;background:var(--b);color:#17171c;font-weight:600;font-size:18px;padding:9px 16px 11px;box-shadow:inset 0 -4px rgb(0 0 0/.18)}
-.step li:hover{transform:translateY(-5px)}.step li::before,.bricks li::before{content:"";position:absolute;left:8px;top:-7px;height:7px;width:32px;background:linear-gradient(90deg,var(--b) 12px,transparent 12px 20px,var(--b) 20px)}
+.step ul{list-style:none;display:flex;flex-wrap:wrap;gap:20px 10px;margin-top:38px}
+.step li{--b:#ffc93c;transition:transform .15s;position:relative;background:var(--b);color:#17171c;font-weight:600;font-size:18px;padding:9px 16px 11px;box-shadow:inset 0 -4px rgb(0 0 0/.18)}
+.step li:hover{transform:translateY(-5px)}.step li::before{content:"";position:absolute;left:8px;top:-7px;height:7px;width:32px;background:linear-gradient(90deg,var(--b) 12px,transparent 12px 20px,var(--b) 20px)}
 .pipe{--c:#2b57c4;color:#fff}
 .see{--c:#fff1d6}.see li{--b:#ffa15c}
 .ask{--c:#ffc93c}.ask li{--b:#fff}
@@ -56,10 +56,10 @@ img,svg{display:block;max-width:100%;height:auto}a{color:inherit}
 .app:hover{transform:translateY(-8px)}.app:hover span{background:#a93345}
 .roof{background:#c3e8f7}.piano{background:#101a33;color:#fff}.kids{background:#fff1d6}.access{background:#fff;outline:3px solid #17171c;outline-offset:-3px}.tiles{background:#12303a;color:#fff}.garage{background:#ebd3a2}
 .bye{--c:#c4552c;color:#fff;padding:clamp(56px,8vw,96px) 0}
-.bye .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}.bye img{width:clamp(150px,20vw,240px)}.bye p{font-size:21px;margin:18px 0 34px;max-width:30em}.bye .btn{margin:0 10px 10px 0}.bye .alt{background:none;box-shadow:inset 0 0 0 3px #fff}
+.bye p{font-size:21px;margin:18px 0 34px;max-width:30em}.bye .btn{margin:0 10px 10px 0}.bye .alt{background:none;box-shadow:inset 0 0 0 3px #fff}
 @media(max-width:820px){
 body{font-size:18px}.in{padding:0 22px}
-.hero{min-height:0}.hero .in{grid-template-columns:1fr;gap:0}.hero .say{padding:44px 0 26px}.hero .line{margin-top:22px}.hero ul{margin-top:26px;gap:16px 10px}.sun{width:72px;right:auto;left:40px;top:306px}.c1{display:none}.c2{display:none}.bye .in{grid-template-columns:1fr}.bye img{width:140px}.hero .me{max-width:290px;justify-self:center}
+.hero{min-height:0}.hero .in{grid-template-columns:1fr;gap:0}.hero .say{padding:44px 0 26px}.hero .line{margin-top:22px}.sun{width:72px;right:auto;left:40px;top:232px}.c1{display:none}.c2{display:none}.hero .me{max-width:290px;justify-self:center}
 .step .in,.step:nth-of-type(odd) .in{grid-template-columns:1fr;gap:34px}.step:nth-of-type(odd) img{order:0}
 .step p{font-size:19px;margin-top:12px}.step ul{margin-top:30px}
 .g{grid-template-columns:1fr;margin-top:30px}
@@ -70,13 +70,13 @@ body{font-size:18px}.in{padding:0 22px}
 </head>
 <body>
 <header class="hero"><div class="in"><div class="say"><h1 aria-label="Ofri Mor">{{NAME}}</h1>
-<p class="line">I make data easy to understand.</p><ul class="bricks"><li>Data analyst</li><li>Data engineer</li></ul></div>
+<p class="line">I make data easy to understand.</p></div>
 <img class="sun" src="img/sun.svg" alt=""><img class="cloud c1" src="img/cloud.svg" alt=""><img class="cloud c2" src="img/cloud.svg" alt="">
 <img class="me" src="img/me.svg" alt="Ofri as a brick figure, with a hiking backpack" width="320" height="300"></div><div class="floor"></div></header>
 <main>
 {{STEPS}}
 <section class="apps"><div class="in"><h2>After work, I build apps</h2><div class="g">{{APPS}}</div></div></section>
 </main>
-<footer class="bye"><div class="in"><div><h2>Let's talk</h2><p>Or play tennis. I'm a certified instructor, and I play piano too.</p><a class="btn" href="https://www.linkedin.com/in/ofri-mor-10a7b7422">Message me on LinkedIn</a><a class="btn alt" href="https://github.com/ofriimor">GitHub</a></div><img src="img/tennis.svg" alt="" width="370" height="410"></div></footer>
+<footer class="bye"><div class="in"><div><h2>Let's talk</h2><p>Or play tennis. I'm a certified instructor, and I play piano too.</p><a class="btn" href="https://www.linkedin.com/in/ofri-mor-10a7b7422">Message me on LinkedIn</a><a class="btn alt" href="https://github.com/ofriimor">GitHub</a></div></div></footer>
 </body>
 </html>
