@@ -5,8 +5,6 @@
 
 ### I build AI products where the model understands and tested code decides.
 
-From a sentence in Hebrew to a planned hike, or from a piano recording to a lesson. *Powered by curiosity.*
-
 ## Selected work
 
 <table>
