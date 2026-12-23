@@ -29,7 +29,7 @@ module.exports = (req, res) => {
   const age = Math.max(1, Math.min(300, Math.ceil((next - now) / 1000)))
   res.setHeader('Content-Type', 'image/svg+xml; charset=utf-8')
   res.setHeader('Cache-Control', `public, max-age=${age}, must-revalidate`)
-  res.end(fs.readFileSync(path.join(process.cwd(), 'house', `${n}-${mode}.svg`)))
+  res.end(fs.readFileSync(path.join(__dirname, '..', 'house', `${n}-${mode}.svg`)))
 }
 module.exports.sun = sun
 module.exports.scene = scene
