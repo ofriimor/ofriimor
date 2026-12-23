@@ -1,0 +1,4 @@
+{
+  "functions": { "api/house.js": { "includeFiles": "house/**" } },
+  "rewrites": [{ "source": "/profile/:n.svg", "destination": "/api/house?n=:n" }]
+}
